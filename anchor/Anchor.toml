@@ -1,15 +1,14 @@
+[toolchain]
+
 [features]
-seeds = false
+resolution = true
 skip-lint = false
 
 [programs.devnet]
-escrow = "TrustPay1111111111111111111111111111111111111"
+escrow = "8Krj4FZUpBkY3ZL7MrwBsE6AKLdL3Yjh7sYtq8Sq54rJ"
 
 [programs.localnet]
-escrow = "TrustPay1111111111111111111111111111111111111"
-
-[registry]
-url = "https://api.apr.dev"
+escrow = "E6yTopybe5R3Qadeo58BpeceR4HNdYv8ZNpwj5nVLswz"
 
 [provider]
 cluster = "devnet"
@@ -17,3 +16,5 @@ wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[hooks]

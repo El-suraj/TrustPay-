@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use anchor_lang::system_program;
 
-declare_id!("TrustPay1111111111111111111111111111111111111");
+declare_id!("8Krj4FZUpBkY3ZL7MrwBsE6AKLdL3Yjh7sYtq8Sq54rJ");
 
 #[program]
 pub mod escrow {
